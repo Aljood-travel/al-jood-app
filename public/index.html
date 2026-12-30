@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شركة الجود للسياحة والسفر</title>
+<meta name="description" content="عروض سفر من بغداد إلى العالم: طيران، فنادق، فيزا، رحلات سياحية">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230a1f44'/><text x='50' y='72' font-size='62' text-anchor='middle' fill='%23f5e6c8' font-family='Georgia'>J</text></svg>">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Segoe UI',Tahoma,Arial,sans-serif;color:#f7f1de;background:#071633;min-height:100vh}
+.bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(160deg,#071633,#0a2450 45%,#123a7a 75%,#071633);background-size:200% 200%;animation:shift 18s ease-in-out infinite alternate;overflow:hidden}
+@keyframes shift{from{background-position:0% 0%}to{background-position:100% 100%}}
+.bg::before{content:'';position:absolute;inset:-40%;background:radial-gradient(circle at 25% 20%,rgba(212,175,55,.28),transparent 32%),radial-gradient(circle at 80% 85%,rgba(212,175,55,.16),transparent 36%);animation:glow 12s ease-in-out infinite alternate}
+@keyframes glow{from{transform:translateY(-2%)}to{transform:translateY(2%)}}
+.plane{position:absolute;font-size:26px;opacity:.85;animation:fly 22s linear infinite}
+@keyframes fly{from{transform:translate(-10vw,70vh) rotate(-18deg)}to{transform:translate(110vw,-10vh) rotate(-18deg)}}
+@media(prefers-reduced-motion:reduce){.bg,.bg::before,.plane{animation:none}}
+header{display:flex;align-items:center;gap:12px;padding:16px 20px;max-width:1100px;margin:auto}
+.logo{width:52px;height:52px;border-radius:14px;background:#0a1f44;border:2px solid #d4af37;display:grid;place-items:center;font-family:Georgia,serif;font-size:34px;color:#f5e6c8}
+h1{margin:0;font-size:clamp(20px,4vw,30px)} .sub{color:#d9c98f;font-size:14px}
+main{max-width:1100px;margin:auto;padding:0 16px 110px}
+.hero{text-align:center;padding:26px 10px 8px}.hero h2{font-size:clamp(26px,6vw,44px);margin:0 0 8px}.gold{color:#e8c65a}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 12px}
+input,select,textarea{padding:12px;border-radius:12px;border:1px solid #35558f;background:rgba(10,31,68,.85);color:#fff;font:inherit;width:100%}
+.tools input{flex:1;min-width:200px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{padding:8px 16px;border-radius:999px;border:1px solid #d4af37;background:transparent;color:#f5e6c8;cursor:pointer;font:inherit}
+.chip.on{background:#d4af37;color:#071633;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:rgba(10,31,68,.82);border:1px solid rgba(212,175,55,.45);border-radius:18px;padding:18px;backdrop-filter:blur(4px)}
+.card .em{font-size:44px}.card h3{margin:8px 0 4px;font-size:22px}.price{color:#e8c65a;font-weight:800;font-size:20px}
+.card p{color:#d8e2f5;line-height:1.7;min-height:54px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;cursor:pointer}
+.btn{background:#d4af37;color:#071633;border:0;border-radius:12px;padding:11px 18px;font-weight:800}
+.btn.ghost{background:transparent;color:#f5e6c8;border:1px solid #d4af37}
+.icon{background:transparent;border:1px solid #35558f;color:#fff;border-radius:12px;padding:10px 13px}
+.icon.fav{border-color:#e8c65a;color:#e8c65a}
+section.box{margin-top:34px;background:rgba(10,31,68,.7);border:1px solid rgba(212,175,55,.35);border-radius:18px;padding:20px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.svc div{background:rgba(7,22,51,.7);border-radius:14px;padding:16px;line-height:1.8}
+dialog{border:1px solid #d4af37;border-radius:18px;background:#0a2450;color:#fff;max-width:min(520px,92vw);width:100%;padding:22px}
+dialog::backdrop{background:rgba(0,0,0,.65)}
+form{display:grid;gap:12px}label{font-size:14px;color:#d9c98f;display:grid;gap:6px}
+.bar{position:fixed;bottom:0;right:0;left:0;background:rgba(7,22,51,.94);border-top:1px solid #d4af37;padding:12px;text-align:center;z-index:5}
+.bar a{background:#25d366;color:#06300f;text-decoration:none;font-weight:800;padding:12px 26px;border-radius:999px;display:inline-block}
+footer{text-align:center;color:#b9c7e4;padding:24px;line-height:2}
+.small{font-size:13px;color:#b9c7e4}.hidden{display:none}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #35558f;padding:8px;text-align:right;vertical-align:top}
+.toast{position:fixed;bottom:84px;right:50%;transform:translateX(50%);background:#d4af37;color:#071633;font-weight:700;padding:11px 22px;border-radius:999px;z-index:9}
+</style>
+</head>
+<body>
+<div class="bg"><span class="plane">✈️</span></div>
+<header><div class="logo">J</div><div><h1>شركة الجود للسياحة والسفر</h1><div class="sub">AL JOOD TRAVEL &amp; TOURISM ✈️ طيران • فنادق • فيزا • رحلات سياحية</div></div></header>
+<main>
+  <div class="hero"><h2>عروض سفر من بغداد <span class="gold">إلى العالم 🌍</span></h2><p>اختار وجهتك واحجز واتساب بخطوات بسيطة</p></div>
+  <div class="tools"><input id="q" type="search" placeholder="ابحث عن وجهة أو عرض..."></div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <p id="empty" class="hidden" style="text-align:center">لا توجد عروض مطابقة، جرّب كلمة ثانية أو راسلنا واتساب.</p>
+
+  <section class="box"><h2>خدماتنا</h2><div class="svc">
+    <div>🛂 <b>الفيزا</b><br>تتوفر الفيزا لعدة وجهات، راسلنا واتساب للتفاصيل.</div>
+    <div>✈️ <b>عروض الطيران الدولية</b><br>تتوفر عروض الطيران الدولية من بغداد إلى العالم.</div>
+    <div>👥 <b>الكروبات السياحية الخاصة</b><br>تنظيم الكروبات السياحية الخاصة للعوائل والشركات.</div>
+  </div></section>
+
+  <section class="box"><h2>شلون تحجز ويانا؟ بثلاث خطوات</h2>
+    <p>1️⃣ اختار العرض واضغط «احجز» &nbsp; 2️⃣ املأ اسمك ورقمك وتاريخ السفر &nbsp; 3️⃣ نتواصل وياك واتساب ونأكد الحجز</p>
+  </section>
+
+  <section class="box hidden" id="adminBox"><h2>لوحة المالك</h2>
+    <div id="adminLogin"><form id="loginForm"><label>كلمة سر الإدارة<input type="password" id="adminPass" required></label><button class="btn">دخول</button></form></div>
+    <div id="adminPanel" class="hidden">
+      <h3>طلبات الحجز</h3><div style="overflow:auto"><table id="bookingsTable"></table></div>
+      <h3>تعديل العروض</h3><div id="offerAdmin"></div>
+      <h3>إضافة عرض</h3>
+      <form id="addOffer"><label>العنوان<input id="noTitle" required></label><label>التصنيف<select id="noCat"><option>رحلات</option><option>طيران</option><option>فيزا</option></select></label><label>السعر<input id="noPrice" placeholder="مثال: 500,000 دينار"></label><label>التفاصيل<textarea id="noDetails" rows="3"></textarea></label><button class="btn">إضافة العرض</button></form>
+      <p><button class="btn ghost" id="logoutBtn">تسجيل خروج</button></p>
+    </div>
+  </section>
+</main>
+<footer>للحجز والاستفسار واتساب: <a href="https://wa.me/46720321496" style="color:#e8c65a" dir="ltr">+46 720321496</a> • الهاتف: <span dir="ltr">+9647860855824</span><br>إنستغرام وتيك توك: @al_jood.travel<br><button class="chip" id="adminToggle">دخول المالك</button></footer>
+<div class="bar"><a href="https://wa.me/46720321496?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B1%D9%88%D8%B6%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1" target="_blank" rel="noopener">احجز واتساب 📲</a></div>
+
+<dialog id="detailDlg"><div id="detailBody"></div><p class="row"><button class="btn" id="detailBook">احجز هذا العرض</button><button class="btn ghost" onclick="detailDlg.close()">إغلاق</button></p></dialog>
+<dialog id="bookDlg"><h3>طلب حجز</h3><form id="bookForm">
+  <label>الاسم<input id="bName" required></label>
+  <label>رقم الهاتف<input id="bPhone" required inputmode="tel"></label>
+  <label>العرض<select id="bOffer"></select></label>
+  <label>تاريخ السفر<input id="bDate" type="date"></label>
+  <label>عدد الأشخاص<input id="bPeople" type="number" min="1" value="1"></label>
+  <label>ملاحظات<textarea id="bNotes" rows="2"></textarea></label>
+  <button class="btn">إرسال الطلب وفتح واتساب</button>
+  <button class="btn ghost" type="button" onclick="bookDlg.close()">إلغاء</button>
+</form></dialog>
+<div id="toast" class="toast hidden"></div>
+
+<script>
+const WA='46720321496';
+let offers=[],cat='الكل';
+const favs=new Set(JSON.parse(localStorage.getItem('aljood-favs')||'[]'));
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(m){const t=$('toast');t.textContent=m;t.classList.remove('hidden');setTimeout(()=>t.classList.add('hidden'),2600)}
+async function load(){const r=await fetch('/api/offers');offers=(await r.json()).offers;renderChips();render();
+  $('bOffer').innerHTML=offers.map(o=>`<option>${esc(o.title)} — ${esc(o.price)}</option>`).join('');}
+function renderChips(){const cats=['الكل','رحلات','طيران','فيزا','المفضلة'];
+  $('chips').innerHTML=cats.map(c=>`<button class="chip ${c===cat?'on':''}" onclick="cat='${c}';renderChips();render()">${c}</button>`).join('');}
+function render(){const q=$('q').value.trim();
+  const list=offers.filter(o=>(cat==='الكل'||(cat==='المفضلة'?favs.has(o.id):o.category===cat))&&(!q||(o.title+o.details+o.price).includes(q)));
+  $('empty').classList.toggle('hidden',list.length>0);
+  $('grid').innerHTML=list.map(o=>`<article class="card"><div class="em">${esc(o.emoji||'✈️')}</div><h3>${esc(o.title)}</h3>
+    <div class="price">${esc(o.price)}</div><p>${esc(o.details)}</p>
+    <div class="row"><button class="btn" onclick="openBook('${o.id}')">احجز</button>
+    <button class="btn ghost" onclick="openDetail('${o.id}')">التفاصيل</button>
+    <button class="icon ${favs.has(o.id)?'fav':''}" title="مفضلة" onclick="toggleFav('${o.id}')">${favs.has(o.id)?'★':'☆'}</button>
+    <button class="icon" title="مشاركة" onclick="shareOffer('${o.id}')">مشاركة</button></div></article>`).join('');}
+$('q').addEventListener('input',render);
+function toggleFav(id){favs.has(id)?favs.delete(id):favs.add(id);localStorage.setItem('aljood-favs',JSON.stringify([...favs]));render()}
+let current=null;
+function openDetail(id){current=offers.find(o=>o.id===id);
+  $('detailBody').innerHTML=`<div style="font-size:54px">${esc(current.emoji||'✈️')}</div><h3>${esc(current.title)}</h3><div class="price">${esc(current.price)}</div><p style="line-height:1.9">${esc(current.details)}</p><p class="small">التصنيف: ${esc(current.category)} • الأسعار والمواعيد حسب التوفر، أكّدها ويانا واتساب قبل الحجز.</p>`;
+  detailDlg.showModal();}
+$('detailBook').onclick=()=>{detailDlg.close();openBook(current.id)};
+function openBook(id){const o=offers.find(x=>x.id===id);if(o)$('bOffer').value=`${o.title} — ${o.price}`;bookDlg.showModal()}
+async function shareOffer(id){const o=offers.find(x=>x.id===id);
+  const text=`${o.title} — ${o.price}\n${o.details}\nشركة الجود للسياحة والسفر، للحجز واتساب: +46 720321496\n${location.href}`;
+  if(navigator.share){try{await navigator.share({title:o.title,text,url:location.href})}catch{}}
+  else{await navigator.clipboard.writeText(text);toast('تم نسخ العرض ✅')}}
+$('bookForm').addEventListener('submit',async e=>{e.preventDefault();
+  const data={name:$('bName').value,phone:$('bPhone').value,offer:$('bOffer').value,date:$('bDate').value,people:$('bPeople').value,notes:$('bNotes').value};
+  try{await fetch('/api/bookings',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});}catch{}
+  const msg=`مرحبًا شركة الجود، أريد الحجز:\nالاسم: ${data.name}\nالهاتف: ${data.phone}\nالعرض: ${data.offer}\nتاريخ السفر: ${data.date||'غير محدد'}\nعدد الأشخاص: ${data.people}\nملاحظات: ${data.notes||'-'}`;
+  bookDlg.close();toast('وصل طلب الحجز للشركة ✅');
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');});
+
+/* لوحة المالك */
+$('adminToggle').onclick=()=>{$('adminBox').classList.toggle('hidden');$('adminBox').scrollIntoView({behavior:'smooth'})};
+$('loginForm').addEventListener('submit',async e=>{e.preventDefault();
+  const r=await fetch('/api/admin/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:$('adminPass').value})});
+  if(!r.ok){toast((await r.json()).error||'فشل الدخول');return}
+  $('adminLogin').classList.add('hidden');$('adminPanel').classList.remove('hidden');loadAdmin();});
+$('logoutBtn').onclick=async()=>{await fetch('/api/admin/logout',{method:'POST'});location.reload()};
+async function loadAdmin(){
+  const b=(await (await fetch('/api/admin/bookings')).json()).bookings||[];
+  $('bookingsTable').innerHTML='<tr><th>الاسم</th><th>الهاتف</th><th>العرض</th><th>التاريخ</th><th>الأشخاص</th><th>ملاحظات</th><th>الحالة</th></tr>'+
+    (b.length?b.map(x=>`<tr><td>${esc(x.name)}</td><td dir="ltr">${esc(x.phone)}</td><td>${esc(x.offer)}</td><td>${esc(x.date)}</td><td>${x.people}</td><td>${esc(x.notes)}</td>
+    <td><select onchange="setStatus('${x.id}',this.value)">${['جديد','تم التواصل','مؤكد','ملغي'].map(s=>`<option ${s===x.status?'selected':''}>${s}</option>`).join('')}</select></td></tr>`).join(''):'<tr><td colspan="7">لا توجد طلبات بعد</td></tr>');
+  $('offerAdmin').innerHTML=offers.map(o=>`<form class="card" style="margin-bottom:12px" onsubmit="return saveOffer(event,'${o.id}')">
+    <label>العنوان<input name="title" value="${esc(o.title)}"></label>
+    <label>السعر<input name="price" value="${esc(o.price)}"></label>
+    <label>التفاصيل<textarea name="details" rows="2">${esc(o.details)}</textarea></label>
+    <div class="row"><button class="btn">حفظ</button><button class="btn ghost" type="button" onclick="delOffer('${o.id}')">حذف</button></div></form>`).join('');}
+async function setStatus(id,status){await fetch('/api/admin/bookings/'+id,{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({status})});toast('تحدثت الحالة ✅')}
+async function saveOffer(e,id){e.preventDefault();const f=new FormData(e.target);
+  await fetch('/api/admin/offers/'+id,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(f))});
+  toast('انحفظ العرض ✅');await load();loadAdmin();return false}
+async function delOffer(id){if(!confirm('حذف هذا العرض؟'))return;await fetch('/api/admin/offers/'+id,{method:'DELETE'});await load();loadAdmin()}
+$('addOffer').addEventListener('submit',async e=>{e.preventDefault();
+  await fetch('/api/admin/offers',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({title:$('noTitle').value,category:$('noCat').value,price:$('noPrice').value,details:$('noDetails').value})});
+  e.target.reset();toast('انضاف العرض ✅');await load();loadAdmin();});
+load();
+</script>
+</body>
+</html>
