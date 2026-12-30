@@ -1,0 +1,1 @@
+{"description":"تطبيق شركة الجود للسياحة والسفر","engines":{"node":">=18"},"main":"server.js","name":"al-jood-travel-app","scripts":{"start":"node server.js"},"version":"1.0.0"}
